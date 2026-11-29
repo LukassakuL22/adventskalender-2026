@@ -1,0 +1,9 @@
+private/
+CLAUDE.md
+ANLEITUNG.md
+praesentation/
+adventskalender_einzeldatei.html
+__pycache__/
+node_modules/
+*.zip
+.DS_Store
