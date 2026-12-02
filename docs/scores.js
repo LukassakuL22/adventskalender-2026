@@ -4,5 +4,5 @@ var SCORES = {
   "Team Comeback": 1,
   "Team Doppelt gemoppelt": 1,
   "Team Windschatten": 0,
-  "Team Filibuster": 1
+  "Team Filibuster": 2
 };
