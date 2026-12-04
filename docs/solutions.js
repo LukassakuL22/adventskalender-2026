@@ -15,5 +15,23 @@ var SOLUTIONS = {
     "winners": [
       "Team Filibuster"
     ]
+  },
+  "3": {
+    "de": "Eine Landkarte.",
+    "en": "A map.",
+    "winners": [
+      "Team Comeback",
+      "Team Windschatten",
+      "Team Filibuster"
+    ]
+  },
+  "4": {
+    "de": "Hufflepuff mit 4 Stimmen (Marc, Christina, Martin, Michael). Ravenclaw hat 3 (Annika, Arthur, Marissa), Slytherin 1 (Claire) und Gryffindor 1 (Lukas).",
+    "en": "Hufflepuff with 4 votes (Marc, Christina, Martin, Michael). Ravenclaw has 3 (Annika, Arthur, Marissa), Slytherin 1 (Claire) and Gryffindor 1 (Lukas).",
+    "winners": [
+      "Team Doppelt gemoppelt",
+      "Team Comeback",
+      "Team Windschatten"
+    ]
   }
 };
