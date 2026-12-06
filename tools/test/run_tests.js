@@ -62,7 +62,8 @@ const closeCard = t => { t.d.getElementById('overlay').hidden = true; t.w.busy =
 
   // 2) Livebetrieb am 2. Dezember (Gerätezeit): Sperre, Abgabe
   const calls = [];
-  const html = fs.readFileSync(live, 'utf8').replace('var SUBMIT_URL = "";', 'var SUBMIT_URL = "https://example.test/exec";');
+  const html = fs.readFileSync(live, 'utf8').replace(/var SUBMIT_URL = "[^"]*";/, 'var SUBMIT_URL = "https://example.test/exec";')
+    .replace(/var SOLUTIONS = \{[\s\S]*?\n\};/, 'var SOLUTIONS = {};');  // simuliert den 2.12.: noch keine Lösungen
   t = load(html, { now: '2026-12-02T10:00:00', fetch: (u, o) => { calls.push(JSON.parse(o.body)); return Promise.resolve({ json: () => Promise.resolve({ ok: true }) }); } });
   await sleep(300);
   check('Livebetrieb lädt ohne Fehler', t.errors.length === 0, t.errors.join('; '));
@@ -85,7 +86,8 @@ const closeCard = t => { t.d.getElementById('overlay').hidden = true; t.w.busy =
   t.w.close();
 
   // 3) Autor-Team darf nicht mitraten
-  const html2 = fs.readFileSync(live, 'utf8').replace('var QUESTIONS = {', 'var QUESTIONS = {\n "10": {"de":"Teamfrage?","en":"Team question?","input":"text","author":"Team Windschatten"},');
+  // nach den echten Fragen setzen, damit eine echte Tag-10-Frage die Testfrage nicht überschreibt
+  const html2 = fs.readFileSync(live, 'utf8').replace('var SOLUTIONS = ', 'QUESTIONS["10"] = {"de":"Teamfrage?","en":"Team question?","input":"text","author":"Team Windschatten"};\nvar SOLUTIONS = ');
   t = load(html2, { now: '2026-12-10T09:00:00' }); await sleep(300);
   t.w.localStorage.setItem('advent-team', 'Team Windschatten');
   t.d.querySelectorAll('.door')[9].click(); await sleep(900);

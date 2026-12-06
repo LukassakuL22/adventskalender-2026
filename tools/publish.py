@@ -21,6 +21,8 @@ MASTER = ROOT / "private" / "fragen.md"
 CONFIG = ROOT / "docs" / "config.js"
 OUT_Q = ROOT / "docs" / "questions.js"
 OUT_S = ROOT / "docs" / "solutions.js"
+MEDIA_SRC = ROOT / "private" / "medien"   # Audio/Video liegen privat ...
+MEDIA_OUT = ROOT / "docs" / "media"       # ... und werden erst mit ihrer Frage hierher kopiert
 YEAR = 2026
 TYPES = {"zahl": "number", "zeit": "time", "text": "text", "wahl": "choice"}
 
@@ -98,6 +100,12 @@ def build(records, through, sol_through, warn):
         if r.get("hinweis"): q["noteDe"] = r["hinweis"]
         if r.get("note"): q["noteEn"] = r["note"]
         if r.get("bild"): q["image"] = r["bild"]
+        audio = [x.strip() for x in r.get("audio", "").split(",") if x.strip()]
+        if audio: q["audio"] = ["media/" + x for x in audio]
+        if r.get("video"): q["video"] = "media/" + r["video"].strip()
+        for f in audio + ([r["video"].strip()] if r.get("video") else []):
+            if not (MEDIA_SRC / f).is_file():
+                warn(f"Tag {day}: Mediendatei private/medien/{f} fehlt.")
         if r.get("autor"):
             q["author"] = r["autor"]
             if teams and r["autor"] not in teams:
@@ -134,6 +142,25 @@ def render(through, sol_through, warn=print):
     return js("QUESTIONS", questions, head), js("SOLUTIONS", solutions, head), questions, solutions
 
 
+def sync_media(questions):
+    """Kopiert nur die Medien veröffentlichter Fragen nach docs/media und entfernt alle anderen."""
+    import shutil
+    wanted = set()
+    for q in questions.values():
+        for src in q.get("audio", []) + ([q["video"]] if q.get("video") else []):
+            wanted.add(src.split("/", 1)[1])
+    MEDIA_OUT.mkdir(exist_ok=True)
+    for f in MEDIA_OUT.iterdir():
+        if f.is_file() and f.name not in wanted:
+            f.unlink()
+            print(f"Medien entfernt: docs/media/{f.name}")
+    for name in sorted(wanted):
+        src, dst = MEDIA_SRC / name, MEDIA_OUT / name
+        if src.is_file() and (not dst.exists() or dst.stat().st_size != src.stat().st_size):
+            shutil.copyfile(src, dst)
+            print(f"Medien veröffentlicht: docs/media/{name}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--through", type=int)
@@ -157,6 +184,7 @@ def main():
     OUT_Q.write_text(q_js, encoding="utf-8")
     OUT_S.write_text(s_js, encoding="utf-8")
     print("docs/questions.js und docs/solutions.js geschrieben.")
+    sync_media(qs)
     if a.all:
         print("ACHTUNG: --all ist nur für die lokale Vorschau. Vor dem Pushen bitte normal 'python3 tools/publish.py' ausführen.")
 

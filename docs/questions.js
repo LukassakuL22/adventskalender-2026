@@ -126,5 +126,13 @@ var QUESTIONS = {
         "en": "Team Filibuster"
       }
     ]
+  },
+  "10": {
+    "de": "Christina fragt: In welchem Jahr wurde unsere Küche umgebaut?",
+    "en": "Christina asks: In which year was our kitchen remodelled?",
+    "input": "number",
+    "noteDe": "Gesucht ist eine Jahreszahl.",
+    "noteEn": "We are looking for a year.",
+    "author": "Team Comeback"
   }
 };
