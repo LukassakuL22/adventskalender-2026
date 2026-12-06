@@ -33,5 +33,22 @@ var SOLUTIONS = {
       "Team Comeback",
       "Team Windschatten"
     ]
+  },
+  "5": {
+    "de": "105 Paar Schuhe. Marissa ca. 25, Arthur und Claire je 16, Christina 15, Michael 10, Lukas 8, Marc 6, Martin 5, Annika 4.",
+    "en": "105 pairs of shoes. Marissa about 25, Arthur and Claire 16 each, Christina 15, Michael 10, Lukas 8, Marc 6, Martin 5, Annika 4.",
+    "winners": [
+      "Team Comeback"
+    ]
+  },
+  "6": {
+    "de": "156 Schläge. Von 1 bis 12 Uhr sind es 1+2+…+12 = 78, von 13 bis 24 Uhr noch einmal 78.",
+    "en": "156 strikes. From 1:00 to 12:00 it is 1+2+…+12 = 78, from 13:00 to 24:00 another 78.",
+    "winners": [
+      "Team Comeback",
+      "Team Doppelt gemoppelt",
+      "Team Windschatten",
+      "Team Filibuster"
+    ]
   }
 };

@@ -31,3 +31,14 @@ assert pattern.search(html), "Lade-Block in docs/index.html nicht gefunden"
 html = pattern.sub(lambda m: inline, html, count=1)
 pathlib.Path(a.out).write_text(html, encoding="utf-8")
 print("geschrieben:", a.out)
+
+# Audio/Video der Fragen neben die Datei kopieren (Ordner media/), damit die Vorschau sie abspielen kann
+import json, shutil
+names = set(re.findall(r'"media/([^"]+)"', q_js))
+out_media = pathlib.Path(a.out).resolve().parent / "media"
+if names and out_media != publish.MEDIA_OUT.resolve():
+    out_media.mkdir(exist_ok=True)
+    for n in sorted(names):
+        if (publish.MEDIA_SRC / n).is_file():
+            shutil.copyfile(publish.MEDIA_SRC / n, out_media / n)
+    print(f"{len(names)} Mediendateien kopiert nach:", out_media)
