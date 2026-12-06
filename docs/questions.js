@@ -134,5 +134,59 @@ var QUESTIONS = {
     "noteDe": "Gesucht ist eine Jahreszahl.",
     "noteEn": "We are looking for a year.",
     "author": "Team Comeback"
+  },
+  "12": {
+    "de": "Annika hat fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
+    "en": "Annika has prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
+    "input": "text",
+    "noteDe": "Schreibt alle fünf Lieder in eure Antwort, in der Reihenfolge der Ausschnitte (1 bis 5).",
+    "noteEn": "Write all five songs into your answer, in the order of the clips (1 to 5).",
+    "audio": [
+      "media/tag12_1.mp3",
+      "media/tag12_2.mp3",
+      "media/tag12_3.mp3",
+      "media/tag12_4.mp3",
+      "media/tag12_5.mp3"
+    ],
+    "author": "Team Windschatten"
+  },
+  "14": {
+    "de": "In den späten 90ern ging Arthur noch per Modem ins Internet. Über Plattformen wie Napster lud er Lieder herunter, nach rund 20 Minuten Wartezeit war ein Song endlich auf dem Rechner. Möglich wurde das erst durch das MP3-Format, bis heute der Standard. Wer hat das MP3-Format entwickelt?",
+    "en": "In the late 90s, Arthur still went online with a modem. On platforms like Napster he downloaded songs, and after about 20 minutes of waiting a song was finally on his computer. This was only possible thanks to the MP3 format, still the standard today. Who developed the MP3 format?",
+    "input": "text",
+    "noteDe": "Gesucht ist eine Einrichtung (Firma oder Institut), keine einzelne Person.",
+    "noteEn": "We are looking for an organisation (company or institute), not a single person.",
+    "author": "Team Comeback"
+  },
+  "16": {
+    "de": "Martin hat fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
+    "en": "Martin has prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
+    "input": "text",
+    "noteDe": "Schreibt alle fünf Lieder in eure Antwort, in der Reihenfolge der Ausschnitte (1 bis 5).",
+    "noteEn": "Write all five songs into your answer, in the order of the clips (1 to 5).",
+    "audio": [
+      "media/tag16_1.mp3",
+      "media/tag16_2.mp3",
+      "media/tag16_3.mp3",
+      "media/tag16_4.mp3",
+      "media/tag16_5.mp3"
+    ],
+    "author": "Team Windschatten"
+  },
+  "17": {
+    "de": "Dr. Jeans Guacamole-Lied wurde in der frühen Internetkultur weit bekannt und oft für allerlei Albernheiten hergenommen. Eure Aufgabe: Blickt hinter die Albernheiten! Was wollte die Autorin mit diesem Lied sagen oder erreichen? Ein einfaches Guacamole-Rezept wäre zu einfach. Sucht heute die Avocado hinter der Guacamole.",
+    "en": "Dr. Jean’s guacamole song became widely known in early internet culture and was often used for all kinds of silliness. Your task: look behind the silliness! What did the author want to say or achieve with this song? A simple guacamole recipe would be too easy. Today, find the avocado behind the guacamole.",
+    "input": "text",
+    "noteDe": "Schaut euch zuerst das Video an.",
+    "noteEn": "Watch the video first.",
+    "video": "media/tag17_video.mp4",
+    "author": "Team Filibuster"
+  },
+  "18": {
+    "de": "Wie viele der Türchenzahlen von 1 bis 24 sind Primzahlen?",
+    "en": "How many of the door numbers from 1 to 24 are prime numbers?",
+    "input": "number",
+    "noteDe": "Eine Primzahl ist nur durch 1 und durch sich selbst teilbar. Die 1 zählt nicht als Primzahl.",
+    "noteEn": "A prime number is only divisible by 1 and itself. The number 1 is not a prime."
   }
 };
