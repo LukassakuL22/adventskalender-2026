@@ -623,7 +623,7 @@ function buildInput(box, q, prefill, disabled) {
       if (it.descDe) txt.appendChild(mk("span", "", it.descDe));
       if (it.descEn) txt.appendChild(mk("small", "", it.descEn));
       var s = document.createElement("select"); s.disabled = !!disabled;
-      s.add(new Option("Stadt wählen / Choose a city", ""));
+      s.add(new Option("Stadt / City …", ""));
       (q.options || []).forEach(function (o, k) { s.add(new Option(LET.charAt(k) + ") " + o.de, o.de)); });
       if (pre[i + 1]) s.value = pre[i + 1];
       txt.appendChild(s); row.appendChild(txt); list.appendChild(row); sels.push(s);
