@@ -50,5 +50,12 @@ var SOLUTIONS = {
       "Team Windschatten",
       "Team Filibuster"
     ]
+  },
+  "7": {
+    "de": "Im Schnitt um 06:19 Uhr. Am frühesten klingelt Marc (04:50), am spätesten Claire (08:00). Lukas liegt bei 07:50.",
+    "en": "On average at 06:19. Marc’s alarm goes off first (04:50), Claire’s last (08:00). Lukas is at 07:50.",
+    "winners": [
+      "Team Doppelt gemoppelt"
+    ]
   }
 };

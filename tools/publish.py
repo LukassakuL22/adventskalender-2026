@@ -24,7 +24,8 @@ OUT_S = ROOT / "docs" / "solutions.js"
 MEDIA_SRC = ROOT / "private" / "medien"   # Audio/Video liegen privat ...
 MEDIA_OUT = ROOT / "docs" / "media"       # ... und werden erst mit ihrer Frage hierher kopiert
 YEAR = 2026
-TYPES = {"zahl": "number", "zeit": "time", "text": "text", "wahl": "choice"}
+TYPES = {"zahl": "number", "zeit": "time", "text": "text", "wahl": "choice", "zuordnung": "match"}
+LIST_KEYS = ("optionen", "eintraege")
 
 
 def berlin_today():
@@ -49,7 +50,7 @@ def parse_master(text):
     for raw in text.splitlines():
         m = re.match(r"^# Tag (\d+)\s*$", raw)
         if m:
-            cur = {"_day": int(m.group(1)), "optionen": []}
+            cur = {"_day": int(m.group(1)), "optionen": [], "eintraege": []}
             records[cur["_day"]] = cur
             key = None
             continue
@@ -58,16 +59,16 @@ def parse_master(text):
             continue
         if cur is None:
             continue
-        if raw.startswith("- ") and key == "optionen":
-            cur["optionen"].append(raw[2:].strip())
+        if raw.startswith("- ") and key in LIST_KEYS:
+            cur[key].append(raw[2:].strip())
             continue
-        if raw.startswith("  ") and key and key != "optionen":
+        if raw.startswith("  ") and key and key not in LIST_KEYS:
             cur[key] = (cur[key] + " " + raw.strip()).strip()
             continue
         m = re.match(r"^([A-Za-zäöüÄÖÜß]+):\s*(.*)$", raw)
         if m:
             key = m.group(1).lower()
-            if key != "optionen":
+            if key not in LIST_KEYS:
                 cur[key] = m.group(2).strip()
             continue
     return records
@@ -94,7 +95,7 @@ def build(records, through, sol_through, warn):
             continue
         typ = r.get("typ", "wahl" if r["optionen"] else "text").lower()
         if typ not in TYPES:
-            warn(f"Tag {day}: unbekannter typ '{typ}' (erlaubt: zahl, zeit, text, wahl).")
+            warn(f"Tag {day}: unbekannter typ '{typ}' (erlaubt: zahl, zeit, text, wahl, zuordnung).")
             typ = "text"
         q = {"de": r["frage"], "en": r["question"], "input": TYPES[typ]}
         if r.get("hinweis"): q["noteDe"] = r["hinweis"]
@@ -110,6 +111,17 @@ def build(records, through, sol_through, warn):
             q["author"] = r["autor"]
             if teams and r["autor"] not in teams:
                 warn(f"Tag {day}: autor '{r['autor']}' passt zu keinem Team in config.js ({', '.join(teams)}).")
+        if r.get("fragesteller"):
+            q["askers"] = [x.strip() for x in r["fragesteller"].split(",") if x.strip()]
+        if typ == "zuordnung":
+            items = []
+            for line in r["eintraege"]:
+                f = [x.strip() for x in line.split("|")] + [""] * 5
+                items.append({"de": f[0], "en": f[1] or f[0], "descDe": f[2], "descEn": f[3], "image": f[4]})
+            q["items"] = items
+            q["options"] = [{"de": d.strip(), "en": (e.strip() or d.strip())} for d, _, e in (o.partition("|") for o in r["optionen"])]
+            if len(items) < 2 or len(q["options"]) < 2:
+                warn(f"Tag {day}: typ 'zuordnung' braucht eintraege und optionen.")
         if typ == "wahl":
             opts = []
             for line in r["optionen"]:

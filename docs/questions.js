@@ -128,16 +128,19 @@ var QUESTIONS = {
     ]
   },
   "10": {
-    "de": "Christina fragt: In welchem Jahr wurde unsere Küche umgebaut?",
-    "en": "Christina asks: In which year was our kitchen remodelled?",
+    "de": "In welchem Jahr wurde unsere Küche umgebaut?",
+    "en": "In which year was our kitchen remodelled?",
     "input": "number",
     "noteDe": "Gesucht ist eine Jahreszahl.",
     "noteEn": "We are looking for a year.",
-    "author": "Team Comeback"
+    "author": "Team Comeback",
+    "askers": [
+      "Christina"
+    ]
   },
   "12": {
-    "de": "Annika hat fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
-    "en": "Annika has prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
+    "de": "Wir haben fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
+    "en": "We have prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
     "input": "text",
     "noteDe": "Schreibt alle fünf Lieder in eure Antwort, in der Reihenfolge der Ausschnitte (1 bis 5).",
     "noteEn": "Write all five songs into your answer, in the order of the clips (1 to 5).",
@@ -148,19 +151,119 @@ var QUESTIONS = {
       "media/tag12_4.mp3",
       "media/tag12_5.mp3"
     ],
-    "author": "Team Windschatten"
+    "author": "Team Windschatten",
+    "askers": [
+      "Martin",
+      "Annika"
+    ]
+  },
+  "13": {
+    "de": "Aus welcher Stadt kommen diese sieben französischen Spezialitäten? Ordnet jedem Gericht seine Stadt zu.",
+    "en": "Which city do these seven French specialities come from? Match each dish to its city.",
+    "input": "match",
+    "noteDe": "Jede Stadt passt genau einmal. Die Karte zeigt, wo die Städte liegen.",
+    "noteEn": "Each city fits exactly once. The map shows where the cities are.",
+    "image": "img/tag13_karte.jpg",
+    "author": "Team Filibuster",
+    "askers": [
+      "Claire"
+    ],
+    "items": [
+      {
+        "de": "Galettes",
+        "en": "Galettes",
+        "descDe": "Herzhafte Buchweizen-Crêpes, oft gefüllt mit Schinken, Ei und Käse",
+        "descEn": "Savoury buckwheat crêpes, often filled with ham, egg and cheese",
+        "image": "img/tag13_1.jpg"
+      },
+      {
+        "de": "Cassoulet",
+        "en": "Cassoulet",
+        "descDe": "Langsam geschmorter Eintopf aus weißen Bohnen mit Entenconfit, Schweinefleisch und Wurst",
+        "descEn": "Slow-cooked white bean stew with duck confit, pork and sausage",
+        "image": "img/tag13_2.jpg"
+      },
+      {
+        "de": "Bouillabaisse",
+        "en": "Bouillabaisse",
+        "descDe": "Provenzalischer Fischeintopf mit Safran, serviert mit Rouille-Soße und Croûtons",
+        "descEn": "Provençal fish stew with saffron, served with rouille sauce and croutons",
+        "image": "img/tag13_3.jpg"
+      },
+      {
+        "de": "Welsh",
+        "en": "Welsh",
+        "descDe": "In Bier getränktes Brot mit Schinken und geschmolzenem Cheddar, überbacken und mit Pommes serviert",
+        "descEn": "Bread soaked in beer, topped with ham and melted cheddar, baked and served with fries",
+        "image": "img/tag13_4.jpg"
+      },
+      {
+        "de": "Salade niçoise",
+        "en": "Salade niçoise",
+        "descDe": "Salat aus Tomaten, hartgekochten Eiern, Thunfisch oder Sardellen und schwarzen Oliven",
+        "descEn": "Salad of tomatoes, hard-boiled eggs, tuna or anchovies and black olives",
+        "image": "img/tag13_5.jpg"
+      },
+      {
+        "de": "Choucroute",
+        "en": "Choucroute",
+        "descDe": "Sauerkraut, in Weißwein gegart, mit Würsten, geräuchertem Schweinefleisch und Kartoffeln",
+        "descEn": "Sauerkraut cooked in white wine with sausages, smoked pork and potatoes",
+        "image": "img/tag13_6.jpg"
+      },
+      {
+        "de": "Quenelles de brochet",
+        "en": "Quenelles de brochet",
+        "descDe": "Zarte ovale Hechtklößchen, überbacken in einer cremigen Flusskrebs-Soße (Nantua)",
+        "descEn": "Light oval pike dumplings baked in a creamy crayfish (Nantua) sauce",
+        "image": "img/tag13_7.jpg"
+      }
+    ],
+    "options": [
+      {
+        "de": "Lyon",
+        "en": "Lyon"
+      },
+      {
+        "de": "Marseille",
+        "en": "Marseille"
+      },
+      {
+        "de": "Lille",
+        "en": "Lille"
+      },
+      {
+        "de": "Strasbourg",
+        "en": "Strasbourg"
+      },
+      {
+        "de": "Toulouse",
+        "en": "Toulouse"
+      },
+      {
+        "de": "Rennes",
+        "en": "Rennes"
+      },
+      {
+        "de": "Nice",
+        "en": "Nice"
+      }
+    ]
   },
   "14": {
-    "de": "In den späten 90ern ging Arthur noch per Modem ins Internet. Über Plattformen wie Napster lud er Lieder herunter, nach rund 20 Minuten Wartezeit war ein Song endlich auf dem Rechner. Möglich wurde das erst durch das MP3-Format, bis heute der Standard. Wer hat das MP3-Format entwickelt?",
-    "en": "In the late 90s, Arthur still went online with a modem. On platforms like Napster he downloaded songs, and after about 20 minutes of waiting a song was finally on his computer. This was only possible thanks to the MP3 format, still the standard today. Who developed the MP3 format?",
+    "de": "In den späten 90ern ging ich noch per Modem ins Internet. Über Plattformen wie Napster lud ich Lieder herunter, nach rund 20 Minuten Wartezeit war ein Song endlich auf dem Rechner. Möglich wurde das erst durch das MP3-Format, bis heute der Standard. Wer hat das MP3-Format entwickelt?",
+    "en": "In the late 90s, I still went online with a modem. On platforms like Napster I downloaded songs, and after about 20 minutes of waiting a song was finally on his computer. This was only possible thanks to the MP3 format, still the standard today. Who developed the MP3 format?",
     "input": "text",
     "noteDe": "Gesucht ist eine Einrichtung (Firma oder Institut), keine einzelne Person.",
     "noteEn": "We are looking for an organisation (company or institute), not a single person.",
-    "author": "Team Comeback"
+    "author": "Team Comeback",
+    "askers": [
+      "Arthur"
+    ]
   },
   "16": {
-    "de": "Martin hat fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
-    "en": "Martin has prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
+    "de": "Wir haben fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
+    "en": "We have prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
     "input": "text",
     "noteDe": "Schreibt alle fünf Lieder in eure Antwort, in der Reihenfolge der Ausschnitte (1 bis 5).",
     "noteEn": "Write all five songs into your answer, in the order of the clips (1 to 5).",
@@ -171,7 +274,11 @@ var QUESTIONS = {
       "media/tag16_4.mp3",
       "media/tag16_5.mp3"
     ],
-    "author": "Team Windschatten"
+    "author": "Team Windschatten",
+    "askers": [
+      "Martin",
+      "Annika"
+    ]
   },
   "17": {
     "de": "Dr. Jeans Guacamole-Lied wurde in der frühen Internetkultur weit bekannt und oft für allerlei Albernheiten hergenommen. Eure Aufgabe: Blickt hinter die Albernheiten! Was wollte die Autorin mit diesem Lied sagen oder erreichen? Ein einfaches Guacamole-Rezept wäre zu einfach. Sucht heute die Avocado hinter der Guacamole.",
@@ -180,7 +287,10 @@ var QUESTIONS = {
     "noteDe": "Schaut euch zuerst das Video an.",
     "noteEn": "Watch the video first.",
     "video": "media/tag17_video.mp4",
-    "author": "Team Filibuster"
+    "author": "Team Filibuster",
+    "askers": [
+      "Marc"
+    ]
   },
   "18": {
     "de": "Wie viele der Türchenzahlen von 1 bis 24 sind Primzahlen?",
