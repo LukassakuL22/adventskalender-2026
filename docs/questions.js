@@ -142,8 +142,8 @@ var QUESTIONS = {
     "de": "Wie viel wiegen Mia und Lulu?",
     "en": "How much do Mia and Lulu weigh?",
     "input": "text",
-    "noteDe": "Schätzt beide Gewichte in Kilogramm, zum Beispiel „Mia 15, Lulu 14“. Den Punkt bekommt das Team mit der kleinsten Gesamtabweichung (beide Abweichungen zusammengezählt). Als kleiner Vorgeschmack gibt es zwei Outtakes vom Wiegen.",
-    "noteEn": "Estimate both weights in kilograms, for example “Mia 15, Lulu 14”. The point goes to the team with the smallest total deviation (both deviations added up). As a little teaser, here are two outtakes from the weigh-in.",
+    "noteDe": "Schätzt beide Gewichte in Kilogramm, zum Beispiel „Mia 100, Lulu 200“. Den Punkt bekommt das Team mit der kleinsten Gesamtabweichung (beide Abweichungen zusammengezählt). Als kleiner Vorgeschmack gibt es zwei Outtakes vom Wiegen.",
+    "noteEn": "Estimate both weights in kilograms, for example “Mia 100, Lulu 200”. The point goes to the team with the smallest total deviation (both deviations added up). As a little teaser, here are two outtakes from the weigh-in.",
     "video": [
       "media/tag11_outtake1.mp4",
       "media/tag11_outtake2.mp4"
