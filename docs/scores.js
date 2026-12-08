@@ -2,7 +2,7 @@
    Die Namen müssen genau wie in config.js geschrieben sein. */
 var SCORES = {
   "Team Comeback": 5,
-  "Team Doppelt gemoppelt": 4,
-  "Team Windschatten": 3,
-  "Team Filibuster": 4
+  "Team Doppelt gemoppelt": 5,
+  "Team Windschatten": 4,
+  "Team Filibuster": 5
 };
