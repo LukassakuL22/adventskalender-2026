@@ -59,8 +59,8 @@ var SOLUTIONS = {
     ]
   },
   "8": {
-    "de": "Team Doppelt gemoppelt mit 42 Ländern (Michael 25, Marissa 17). Dahinter Filibuster mit 22, Windschatten mit 20 und Comeback mit 17.",
-    "en": "Team Doppelt gemoppelt with 42 countries (Michael 25, Marissa 17). Behind them Filibuster with 22, Windschatten with 20 and Comeback with 17.",
+    "de": "Team Doppelt gemoppelt ist am meisten gereist.",
+    "en": "Team Doppelt gemoppelt has travelled the most.",
     "winners": [
       "Team Doppelt gemoppelt",
       "Team Windschatten",
