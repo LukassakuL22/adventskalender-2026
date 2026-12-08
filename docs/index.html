@@ -756,7 +756,7 @@ function showQuestion(day, ox, oy) {
   if (q.noteEn) sheet.appendChild(mk("p", "note en", q.noteEn));
   if (q.author) sheet.appendChild(mk("p", "badge-author", "Rätsel von " + q.author));
   if (q.image) { var img = mk("img", "q-img"); img.src = q.image; img.alt = ""; sheet.appendChild(img); }
-  if (q.video) { var vid = mk("video", "q-video"); vid.src = q.video; vid.controls = true; vid.preload = "metadata"; vid.setAttribute("playsinline", ""); sheet.appendChild(vid); }
+  if (q.video) [].concat(q.video).forEach(function (src) { var vid = mk("video", "q-video"); vid.src = src; vid.controls = true; vid.preload = "metadata"; vid.setAttribute("playsinline", ""); sheet.appendChild(vid); });
   if (q.audio) q.audio.forEach(function (src, i) {
     var row = mk("div", "q-audio");
     row.appendChild(mk("span", "", "Ausschnitt " + (i + 1) + " / Clip " + (i + 1)));

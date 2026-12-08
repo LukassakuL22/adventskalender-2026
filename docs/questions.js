@@ -138,6 +138,21 @@ var QUESTIONS = {
       "Christina"
     ]
   },
+  "11": {
+    "de": "Wie viel wiegen Mia und Lulu?",
+    "en": "How much do Mia and Lulu weigh?",
+    "input": "text",
+    "noteDe": "Schätzt beide Gewichte in Kilogramm, zum Beispiel „Mia 15, Lulu 14“. Den Punkt bekommt das Team mit der kleinsten Gesamtabweichung (beide Abweichungen zusammengezählt). Als kleiner Vorgeschmack gibt es zwei Outtakes vom Wiegen.",
+    "noteEn": "Estimate both weights in kilograms, for example “Mia 15, Lulu 14”. The point goes to the team with the smallest total deviation (both deviations added up). As a little teaser, here are two outtakes from the weigh-in.",
+    "video": [
+      "media/tag11_outtake1.mp4",
+      "media/tag11_outtake2.mp4"
+    ],
+    "author": "Team Doppelt gemoppelt",
+    "askers": [
+      "Marissa"
+    ]
+  },
   "12": {
     "de": "Wir haben fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
     "en": "We have prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
@@ -261,6 +276,17 @@ var QUESTIONS = {
       "Arthur"
     ]
   },
+  "15": {
+    "de": "Die Wiggles sind eine australische Kinderband, die in der ganzen englischsprachigen Welt beliebt ist: Sie füllen Stadien in den USA, in Großbritannien, Irland und natürlich Australien. Und sie sind die Lieblingsband von Mia und Lulu. Zu den Top wie viel Prozent der Wiggles-Fans auf Spotify gehören wir dieses Jahr?",
+    "en": "The Wiggles are an Australian children’s band, popular all over the English-speaking world: they sell out stadiums in the USA, the UK, Ireland and of course Australia. They are also Mia and Lulu’s favourite band. In the top what percent of Wiggles fans on Spotify are we this year?",
+    "input": "text",
+    "noteDe": "Gesucht ist die Zahl hinter „Top … %“, zum Beispiel 1 für die Top 1 %. Den Punkt bekommt das Team, das am nächsten dran ist. Bonusfrage ohne Punkt, nur für die Ehre: Auf welchem Platz weltweit stehen wir? Schreibt eure Schätzung gern dazu.",
+    "noteEn": "We are looking for the number in “top … %”, for example 1 for the top 1 %. The point goes to the team closest to it. Bonus question, no point, just for glory: what is our worldwide rank? Feel free to add your guess.",
+    "author": "Team Doppelt gemoppelt",
+    "askers": [
+      "Michael"
+    ]
+  },
   "16": {
     "de": "Wir haben fünf Lieder für euch vorbereitet. Hört euch die fünf Ausschnitte an: Welche Lieder sind das? Nennt jeweils Interpret und Titel.",
     "en": "We have prepared five songs for you. Listen to the five clips: which songs are they? Name the artist and title for each.",
@@ -286,7 +312,9 @@ var QUESTIONS = {
     "input": "text",
     "noteDe": "Schaut euch zuerst das Video an.",
     "noteEn": "Watch the video first.",
-    "video": "media/tag17_video.mp4",
+    "video": [
+      "media/tag17_video.mp4"
+    ],
     "author": "Team Filibuster",
     "askers": [
       "Marc"

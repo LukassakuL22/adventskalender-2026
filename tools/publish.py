@@ -103,8 +103,9 @@ def build(records, through, sol_through, warn):
         if r.get("bild"): q["image"] = r["bild"]
         audio = [x.strip() for x in r.get("audio", "").split(",") if x.strip()]
         if audio: q["audio"] = ["media/" + x for x in audio]
-        if r.get("video"): q["video"] = "media/" + r["video"].strip()
-        for f in audio + ([r["video"].strip()] if r.get("video") else []):
+        videos = [x.strip() for x in r.get("video", "").split(",") if x.strip()]
+        if videos: q["video"] = ["media/" + x for x in videos]
+        for f in audio + videos:
             if not (MEDIA_SRC / f).is_file():
                 warn(f"Tag {day}: Mediendatei private/medien/{f} fehlt.")
         if r.get("autor"):
@@ -159,7 +160,7 @@ def sync_media(questions):
     import shutil
     wanted = set()
     for q in questions.values():
-        for src in q.get("audio", []) + ([q["video"]] if q.get("video") else []):
+        for src in q.get("audio", []) + q.get("video", []):
             wanted.add(src.split("/", 1)[1])
     MEDIA_OUT.mkdir(exist_ok=True)
     for f in MEDIA_OUT.iterdir():
