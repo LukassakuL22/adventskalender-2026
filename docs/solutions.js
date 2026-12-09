@@ -68,8 +68,8 @@ var SOLUTIONS = {
     ]
   },
   "9": {
-    "de": "Team Doppelt gemoppelt traut sich in der Küche am meisten zu.",
-    "en": "Team Doppelt gemoppelt rates its cooking skills the highest.",
+    "de": "Team Doppelt gemoppelt traut sich in der Küche am meisten zu: 15 von 20 Punkten. Windschatten und Filibuster geben sich je 13, Comeback 9.",
+    "en": "Team Doppelt gemoppelt rates its cooking skills the highest: 15 out of 20 points. Windschatten and Filibuster give themselves 13 each, Comeback 9.",
     "winners": [
       "Team Doppelt gemoppelt",
       "Team Windschatten",
