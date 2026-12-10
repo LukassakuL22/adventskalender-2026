@@ -75,5 +75,12 @@ var SOLUTIONS = {
       "Team Windschatten",
       "Team Filibuster"
     ]
+  },
+  "10": {
+    "de": "2016! Im August und September 2016 wurde die Küche umgebaut.",
+    "en": "2016! The kitchen was remodelled in August and September 2016.",
+    "winners": [
+      "Team Filibuster"
+    ]
   }
 };
