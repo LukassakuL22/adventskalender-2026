@@ -82,5 +82,12 @@ var SOLUTIONS = {
     "winners": [
       "Team Filibuster"
     ]
+  },
+  "11": {
+    "de": "Mia wiegt 12,65 kg und Lulu 12,15 kg, zusammen 24,8 kg.",
+    "en": "Mia weighs 12.65 kg and Lulu 12.15 kg, 24.8 kg together.",
+    "winners": [
+      "Team Windschatten"
+    ]
   }
 };
