@@ -89,5 +89,20 @@ var SOLUTIONS = {
     "winners": [
       "Team Windschatten"
     ]
+  },
+  "12": {
+    "de": "1. Roy Orbison: „Oh, Pretty Woman“, 2. Village People: „Y.M.C.A.“, 3. Billie Eilish: „Bad Guy“, 4. Led Zeppelin: „Ramble On“, 5. Deep Purple: „Smoke on the Water“.",
+    "en": "1. Roy Orbison: “Oh, Pretty Woman”, 2. Village People: “Y.M.C.A.”, 3. Billie Eilish: “Bad Guy”, 4. Led Zeppelin: “Ramble On”, 5. Deep Purple: “Smoke on the Water”.",
+    "winners": [
+      "Team Doppelt gemoppelt"
+    ]
+  },
+  "13": {
+    "de": "Galettes: Rennes (Bretagne). Cassoulet: Toulouse (Okzitanien). Bouillabaisse: Marseille (Provence). Welsh: Lille (Hauts-de-France). Salade niçoise: Nice (Côte d’Azur). Choucroute: Strasbourg (Elsass). Quenelles de brochet: Lyon.",
+    "en": "Galettes: Rennes (Brittany). Cassoulet: Toulouse (Occitanie). Bouillabaisse: Marseille (Provence). Welsh: Lille (Hauts-de-France). Salade niçoise: Nice (Côte d’Azur). Choucroute: Strasbourg (Alsace). Quenelles de brochet: Lyon.",
+    "winners": [
+      "Team Doppelt gemoppelt",
+      "Team Windschatten"
+    ]
   }
 };
