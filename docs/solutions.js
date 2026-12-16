@@ -115,5 +115,13 @@ var SOLUTIONS = {
     "winners": [
       "Team Filibuster"
     ]
+  },
+  "16": {
+    "de": "1. AC/DC: „Back in Black“, 2. Michael Jackson: „Thriller“, 3. Toto: „Africa“, 4. Red Hot Chili Peppers: „Can’t Stop“, 5. Britney Spears: „Toxic“.",
+    "en": "1. AC/DC: “Back in Black”, 2. Michael Jackson: “Thriller”, 3. Toto: “Africa”, 4. Red Hot Chili Peppers: “Can’t Stop”, 5. Britney Spears: “Toxic”.",
+    "winners": [
+      "Team Doppelt gemoppelt",
+      "Team Filibuster"
+    ]
   }
 };
