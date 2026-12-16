@@ -108,5 +108,12 @@ var SOLUTIONS = {
   "14": {
     "de": "Das Fraunhofer-Institut für Integrierte Schaltungen (IIS) in Erlangen. Gesucht war gezielt eine Einrichtung, keine einzelne Person. Mehr dazu: https://www.mdr.de/medien360g/medienkultur/mpdrei-erfindung-jubilaeum-104.html",
     "en": "The Fraunhofer Institute for Integrated Circuits (IIS) in Erlangen, Germany. We were looking specifically for an organisation, not a single person. More: https://www.mdr.de/medien360g/medienkultur/mpdrei-erfindung-jubilaeum-104.html"
+  },
+  "15": {
+    "de": "Top 0,05 %! Weltweit stehen wir auf Platz 912 der Wiggles-Fans.",
+    "en": "Top 0.05 %! Worldwide we are number 912 among Wiggles fans.",
+    "winners": [
+      "Team Filibuster"
+    ]
   }
 };
