@@ -326,5 +326,83 @@ var QUESTIONS = {
     "input": "number",
     "noteDe": "Eine Primzahl ist nur durch 1 und durch sich selbst teilbar. Die 1 zählt nicht als Primzahl.",
     "noteEn": "A prime number is only divisible by 1 and itself. The number 1 is not a prime."
+  },
+  "19": {
+    "de": "Bei welchem Team klingelt der Wecker im Durchschnitt am frühesten?",
+    "en": "In which team does the alarm clock go off earliest on average?",
+    "input": "choice",
+    "noteDe": "Für jedes Team wird der Durchschnitt der beiden Wecker-Uhrzeiten (jeweils Ortszeit) berechnet.",
+    "noteEn": "For each team, the average of the two alarm times (each in local time) is calculated.",
+    "options": [
+      {
+        "de": "Team Comeback",
+        "en": "Team Comeback"
+      },
+      {
+        "de": "Team Doppelt gemoppelt",
+        "en": "Team Doppelt gemoppelt"
+      },
+      {
+        "de": "Team Windschatten",
+        "en": "Team Windschatten"
+      },
+      {
+        "de": "Team Filibuster",
+        "en": "Team Filibuster"
+      }
+    ]
+  },
+  "20": {
+    "de": "Die 9 Fragebogen-Teilnehmer haben sich auf einer Skala von 1 bis 10 selbst bewertet. Bei welcher Eigenschaft ist der Durchschnitt am niedrigsten?",
+    "en": "The 9 survey participants rated themselves on a scale of 1 to 10. For which trait is the average the lowest?",
+    "input": "choice",
+    "noteDe": "Je höher die Zahl, desto stärker die Eigenschaft. Jede Eigenschaft wird über alle 9 Personen gemittelt.",
+    "noteEn": "The higher the number, the stronger the trait. Each trait is averaged over all 9 people.",
+    "options": [
+      {
+        "de": "Geduld",
+        "en": "Patience"
+      },
+      {
+        "de": "Kochkünste",
+        "en": "Cooking skills"
+      },
+      {
+        "de": "Umgang mit Niederlagen",
+        "en": "Handling defeat"
+      },
+      {
+        "de": "Spontanität",
+        "en": "Spontaneity"
+      }
+    ]
+  },
+  "21": {
+    "de": "Wie viele Länder hat Lukas bereist?",
+    "en": "How many countries has Lukas visited?",
+    "input": "number",
+    "noteDe": "Gemeint ist die Zahl, die Lukas im Fragebogen angegeben hat.",
+    "noteEn": "Meaning the number Lukas gave in the survey."
+  },
+  "22": {
+    "de": "Wie viele der 9 Fragebogen-Teilnehmer haben im Entweder-oder „süß oder herzhaft“ süß gewählt?",
+    "en": "How many of the 9 survey participants chose sweet in the either-or “sweet or savoury”?",
+    "input": "number",
+    "noteDe": "Jede Person zählt einmal, die 8 Spieler und Lukas.",
+    "noteEn": "Everyone counts once, the 8 players and Lukas."
+  },
+  "23": {
+    "de": "Wie viele der 9 Fragebogen-Teilnehmer würden lieber mit Tieren sprechen können, als jede Sprache der Welt zu beherrschen?",
+    "en": "How many of the 9 survey participants would rather be able to talk to animals than speak every language in the world?",
+    "input": "number",
+    "noteDe": "Jede Person zählt einmal, die 8 Spieler und Lukas.",
+    "noteEn": "Everyone counts once, the 8 players and Lukas."
+  },
+  "24": {
+    "de": "Wie viele Länder haben die 9 Fragebogen-Teilnehmer zusammen bereist?",
+    "en": "How many countries have the 9 survey participants visited in total?",
+    "input": "number",
+    "noteDe": "Jede Person zählt ihre eigenen Länder, alle Zahlen werden addiert. Ein Land, das mehrere besucht haben, zählt mehrfach: Waren zwei Personen in Frankreich, zählt Frankreich zweimal.",
+    "noteEn": "Everyone counts their own countries and all numbers are added. A country several people visited counts several times: if two people have been to France, France counts twice."
   }
 };
