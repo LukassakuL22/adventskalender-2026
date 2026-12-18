@@ -123,5 +123,14 @@ var SOLUTIONS = {
       "Team Doppelt gemoppelt",
       "Team Filibuster"
     ]
+  },
+  "17": {
+    "de": "Hinter der Guacamole steckt ein Kinderlied mit Köpfchen! Dr. Jean ist Lehrerin und hat es für Kinder, Eltern und Lehrkräfte geschrieben: Kinder sollen mitsingen, mitmachen, sich bewegen und Spaß haben und dabei ganz nebenbei lernen und sich entwickeln. Ihr Motto: „You learn on your feet, not on your seat!“ Musik spricht viele Sinne an, macht glücklich, fördert Sprache und Gedächtnis, und Wiederholen macht mit Liedern mehr Spaß als mit Arbeitsblättern.",
+    "en": "Behind the guacamole there is a clever children’s song! Dr. Jean is a teacher and wrote it for children, parents and teachers: children should sing along, join in, move and have fun, and learn and develop along the way. Her motto: “You learn on your feet, not on your seat!” Music engages many senses, makes you happy, builds language and memory, and repeating a song is more fun than repeating a worksheet.",
+    "winners": [
+      "Team Comeback",
+      "Team Doppelt gemoppelt",
+      "Team Windschatten"
+    ]
   }
 };
