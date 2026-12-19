@@ -132,5 +132,23 @@ var SOLUTIONS = {
       "Team Doppelt gemoppelt",
       "Team Windschatten"
     ]
+  },
+  "18": {
+    "de": "9 Primzahlen: 2, 3, 5, 7, 11, 13, 17, 19 und 23.",
+    "en": "9 primes: 2, 3, 5, 7, 11, 13, 17, 19 and 23.",
+    "winners": [
+      "Team Comeback",
+      "Team Windschatten",
+      "Team Filibuster"
+    ]
+  },
+  "19": {
+    "de": "Team Windschatten um 05:45 Uhr (Annika 05:00, Martin 06:30), knapp vor Comeback mit 05:50 (Christina 05:45, Arthur 05:55). Filibuster liegt bei 06:25 (Marc 04:50, Claire 08:00) und Doppelt gemoppelt bei 06:30 (beide 06:30).",
+    "en": "Team Windschatten at 05:45 (Annika 05:00, Martin 06:30), just ahead of Comeback at 05:50 (Christina 05:45, Arthur 05:55). Filibuster is at 06:25 (Marc 04:50, Claire 08:00) and Doppelt gemoppelt at 06:30 (both 06:30).",
+    "winners": [
+      "Team Comeback",
+      "Team Windschatten",
+      "Team Filibuster"
+    ]
   }
 };
