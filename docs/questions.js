@@ -385,18 +385,18 @@ var QUESTIONS = {
     "noteEn": "Meaning the number Lukas gave in the survey."
   },
   "22": {
-    "de": "Wie viele der 9 Fragebogen-Teilnehmer haben im Entweder-oder „süß oder herzhaft“ süß gewählt?",
-    "en": "How many of the 9 survey participants chose sweet in the either-or “sweet or savoury”?",
+    "de": "Wie viele der 9 Fragebogen-Teilnehmer sind Frühaufsteher und fahren lieber in die Berge als ans Meer?",
+    "en": "How many of the 9 survey participants are early birds and would rather go to the mountains than to the sea?",
     "input": "number",
-    "noteDe": "Jede Person zählt einmal, die 8 Spieler und Lukas.",
-    "noteEn": "Everyone counts once, the 8 players and Lukas."
+    "noteDe": "Gezählt wird, wer im Fragebogen bei „Frühaufsteher oder Nachteule“ Frühaufsteher und bei „Berge oder Meer“ Berge gewählt hat, also beides. Jede Person zählt einmal, die 8 Spieler und Lukas.",
+    "noteEn": "We count everyone who chose early bird in “early bird or night owl” and mountains in “mountains or sea” in the survey, so both. Everyone counts once, the 8 players and Lukas."
   },
   "23": {
-    "de": "Wie viele der 9 Fragebogen-Teilnehmer würden lieber mit Tieren sprechen können, als jede Sprache der Welt zu beherrschen?",
-    "en": "How many of the 9 survey participants would rather be able to talk to animals than speak every language in the world?",
+    "de": "Ein Wichtel klettert in einem 10 Meter hohen Schornstein nach oben. Tagsüber schafft er 3 Meter, nachts rutscht er im Schlaf wieder 2 Meter ab. An welchem Tag kommt er oben an?",
+    "en": "An elf is climbing up a chimney that is 10 metres high. During the day he climbs 3 metres, at night he slides back down 2 metres in his sleep. On which day does he reach the top?",
     "input": "number",
-    "noteDe": "Jede Person zählt einmal, die 8 Spieler und Lukas.",
-    "noteEn": "Everyone counts once, the 8 players and Lukas."
+    "noteDe": "Er startet am Morgen von Tag 1 ganz unten. Gesucht ist die Nummer des Tages.",
+    "noteEn": "He starts at the very bottom on the morning of day 1. We are looking for the number of the day."
   },
   "24": {
     "de": "Wie viele Länder haben die 9 Fragebogen-Teilnehmer zusammen bereist?",
