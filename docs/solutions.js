@@ -150,5 +150,13 @@ var SOLUTIONS = {
       "Team Windschatten",
       "Team Filibuster"
     ]
+  },
+  "20": {
+    "de": "Geduld mit 5,2 im Schnitt. Danach folgen Spontanität (5,7), Niederlagen (5,8) und Kochkünste (6,2).",
+    "en": "Patience with an average of 5.2. Then come spontaneity (5.7), handling defeat (5.8) and cooking skills (6.2).",
+    "winners": [
+      "Team Comeback",
+      "Team Filibuster"
+    ]
   }
 };
