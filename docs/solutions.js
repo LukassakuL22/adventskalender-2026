@@ -160,8 +160,8 @@ var SOLUTIONS = {
     ]
   },
   "21": {
-    "de": "27 Länder. Das ist der Höchstwert aller 9 Teilnehmer.",
-    "en": "27 countries. That is the highest value of all 9 participants.",
+    "de": "26 Länder! Im Fragebogen standen 27, aber Deutschland zählt nicht als „bereist“, da wohnt Lukas ja. Damit bleibt er knapp vor Michael (25) der Weltenbummler Nummer 1. Die Liste: Albanien, Australien, Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Italien, Kosovo, Kroatien, Montenegro, Neuseeland, Niederlande, Österreich, Polen, Portugal, Schweden, Schweiz, Serbien, Slowenien, Spanien, Tschechien, Ungarn, USA und Vereinigtes Königreich.",
+    "en": "26 countries! The survey said 27, but Germany doesn’t count as “visited”, since that’s where Lukas lives. That still keeps him just ahead of Michael (25) as globetrotter number 1. The list: Albania, Australia, Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Hungary, Italy, Kosovo, Montenegro, Netherlands, New Zealand, Poland, Portugal, Serbia, Slovenia, Spain, Sweden, Switzerland, United Kingdom and United States.",
     "winners": [
       "Team Filibuster"
     ]
