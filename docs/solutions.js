@@ -158,5 +158,12 @@ var SOLUTIONS = {
       "Team Comeback",
       "Team Filibuster"
     ]
+  },
+  "21": {
+    "de": "27 Länder. Das ist der Höchstwert aller 9 Teilnehmer.",
+    "en": "27 countries. That is the highest value of all 9 participants.",
+    "winners": [
+      "Team Filibuster"
+    ]
   }
 };
