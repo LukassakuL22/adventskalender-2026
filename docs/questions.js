@@ -399,10 +399,10 @@ var QUESTIONS = {
     "noteEn": "He starts at the very bottom on the morning of day 1. We are looking for the number of the day."
   },
   "24": {
-    "de": "Wie viele Länder haben die 9 Fragebogen-Teilnehmer zusammen bereist?",
-    "en": "How many countries have the 9 survey participants visited in total?",
+    "de": "Das große Finale, heute gibt es bis zu 3 Punkte! Wie viele Länder haben die 9 Fragebogen-Teilnehmer zusammen bereist?",
+    "en": "The grand finale, up to 3 points today! How many countries have the 9 survey participants visited in total?",
     "input": "number",
-    "noteDe": "Jede Person zählt ihre eigenen Länder, alle Zahlen werden addiert. Ein Land, das mehrere besucht haben, zählt mehrfach: Waren zwei Personen in Frankreich, zählt Frankreich zweimal.",
-    "noteEn": "Everyone counts their own countries and all numbers are added. A country several people visited counts several times: if two people have been to France, France counts twice."
+    "noteDe": "Jede Person zählt ihre eigenen Länder, alle Zahlen werden addiert. Ein Land, das mehrere besucht haben, zählt mehrfach: Waren zwei Personen in Frankreich, zählt Frankreich zweimal. Punkte heute: Wer am nächsten dran ist, bekommt 3 Punkte, Platz 2 bekommt 2, Platz 3 bekommt 1 und Platz 4 geht leer aus. Gleich nahe Teams teilen sich den besseren Platz und bekommen beide dessen Punkte. Ohne Antwort gibt es 0 Punkte.",
+    "noteEn": "Everyone counts their own countries and all numbers are added. A country several people visited counts several times: if two people have been to France, France counts twice. Points today: the closest team gets 3 points, 2nd place gets 2, 3rd place gets 1 and 4th place gets none. Teams that are equally close share the better place and both get its points. No answer means 0 points."
   }
 };
