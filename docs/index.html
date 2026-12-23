@@ -675,7 +675,7 @@ function renderAnswer(box, day, q) {
   btn.type = "button"; btn.disabled = !open;
   var status = document.createElement("div");
   box.appendChild(btn); box.appendChild(status);
-  if (mine && open) status.appendChild(info("Zuletzt gesendet um " + mine.t + " Uhr. Ihr könnt bis 0 Uhr noch ändern.", "Last sent at " + mine.t + ". You can still change it until midnight.", "ok"));
+  if (mine && open) status.appendChild(info("Zuletzt gesendet um " + mine.t + " Uhr. Ihr könnt bis " + (day === 24 ? "15" : "0") + " Uhr noch ändern.", "Last sent at " + mine.t + ". You can still change it until " + (day === 24 ? "3 pm" : "midnight") + ".", "ok"));
 
   function fallback(text) {
     var f = mk("div", "fallback");
@@ -770,8 +770,8 @@ function showQuestion(day, ox, oy) {
     wish.appendChild(mk("small", "", FINALE.en));
     sheet.appendChild(wish);
   }
-  var how = mk("p", "how", "Eure Antwort zählt, wenn sie bis 0 Uhr (eure Ortszeit) bei " + HOST_NAME + " ankommt. Die Auflösung gibt es am nächsten Tag.");
-  how.appendChild(mk("small", "", "Your answer counts if it arrives before midnight (your local time). The solution follows the next day."));
+  var how = mk("p", "how", "Eure Antwort zählt, wenn sie bis " + (day === 24 ? "15" : "0") + " Uhr (eure Ortszeit) bei " + HOST_NAME + " ankommt. Die Auflösung gibt es am nächsten Tag.");
+  how.appendChild(mk("small", "", "Your answer counts if it arrives before " + (day === 24 ? "3 pm" : "midnight") + " (your local time). The solution follows the next day."));
   sheet.appendChild(how);
   document.getElementById("overlay").hidden = false;
   if (ox !== undefined) {

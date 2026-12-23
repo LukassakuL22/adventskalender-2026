@@ -89,6 +89,7 @@ const closeCard = t => { t.d.getElementById('overlay').hidden = true; t.w.busy =
   // nach den echten Fragen setzen, damit eine echte Tag-10-Frage die Testfrage nicht überschreibt
   const html2 = fs.readFileSync(live, 'utf8').replace('var SOLUTIONS = ', 'QUESTIONS["10"] = {"de":"Teamfrage?","en":"Team question?","input":"text","author":"Team Windschatten"};\nvar SOLUTIONS = ');
   t = load(html2, { now: '2026-12-10T09:00:00' }); await sleep(300);
+  if (t.w.SOLUTIONS) delete t.w.SOLUTIONS['10']; // echte Auflösung von Tag 10 stört hier
   t.w.localStorage.setItem('advent-team', 'Team Windschatten');
   t.d.querySelectorAll('.door')[9].click(); await sleep(900);
   check('Autor-Team sieht keine Abgabe', /von eurem Team/.test(t.d.querySelector('.answer .status-line')?.textContent || '') && !t.d.querySelector('.answer .btn'));
