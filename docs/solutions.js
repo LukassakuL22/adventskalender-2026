@@ -168,6 +168,9 @@ var SOLUTIONS = {
   },
   "22": {
     "de": "3 Personen: Annika, Arthur und Martin sind Frühaufsteher und Bergfans. Christina und Marissa stehen auch früh auf, fahren aber lieber ans Meer. Marc und Lukas mögen die Berge, sind aber Nachteulen.",
-    "en": "3 people: Annika, Arthur and Martin are early birds and mountain fans. Christina and Marissa also get up early but prefer the sea. Marc and Lukas like the mountains but are night owls."
+    "en": "3 people: Annika, Arthur and Martin are early birds and mountain fans. Christina and Marissa also get up early but prefer the sea. Marc and Lukas like the mountains but are night owls.",
+    "winners": [
+      "Team Comeback"
+    ]
   }
 };
