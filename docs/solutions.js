@@ -172,5 +172,15 @@ var SOLUTIONS = {
     "winners": [
       "Team Comeback"
     ]
+  },
+  "23": {
+    "de": "Am 8. Tag! Nach jedem Tag und jeder Nacht ist er nur 1 Meter weiter. Am Morgen von Tag 8 ist er also bei 7 Metern, klettert seine 3 Meter und ist oben, bevor er wieder abrutschen kann. Wer 10 gesagt hat, hat den Wichtel unterschätzt.",
+    "en": "On day 8! After each day and night he is only 1 metre higher. So on the morning of day 8 he is at 7 metres, climbs his 3 metres and is at the top before he can slide back. Anyone who said 10 underestimated the elf.",
+    "winners": [
+      "Team Comeback",
+      "Team Doppelt gemoppelt",
+      "Team Windschatten",
+      "Team Filibuster"
+    ]
   }
 };
